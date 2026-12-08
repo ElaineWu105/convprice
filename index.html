@@ -642,6 +642,7 @@ return function resultsPanel(host){
  '<div class="fr-legend"><span><i class="fr-u" aria-hidden="true"></i>'+'Uniform budget'+'</span><span><i aria-hidden="true"></i>ConvPrice</span><label class="fr-exact"><input type="checkbox" data-fr="exact"> Show exact steps</label></div>'+
  '<svg data-fr="svg" role="img"></svg><div class="fr-summary" aria-live="polite"><strong data-fr="gain"></strong><span data-fr="summary"></span></div>'+
  '<table><thead><tr><th scope="col">'+'Policy'+'</th><th scope="col">'+'Mean tokens'+'</th><th scope="col">'+'Accuracy'+'</th></tr></thead><tbody data-fr="rows"></tbody></table>'+
+ '<p class="fr-note"><strong>Why does the orange line flatten?</strong> ConvPrice reaches 90.42% at 835.72 tokens per prompt. None of the 104 higher-cost settings improved on that result. The flat line shows the best accuracy still available as the budget increases.</p>'+
  '<p class="fr-note">'+'The offline comparison chooses the best measured setting within a budget, or the cheapest setting reaching a target. Costs include the prompt, retained thinking tokens and all required readouts.'+'</p>';
  root.innerHTML=tpl;
  const pick=q=>root.querySelector('[data-fr="'+q+'"]');
@@ -655,7 +656,7 @@ return function resultsPanel(host){
   const x=n=>x0+(n-250)/850*(x1-x0),y=p=>y1-(p-20)/75*(y1-y0);
   const step=arr=>{let out='M'+x(arr[0][0]).toFixed(2)+' '+y(arr[0][1]).toFixed(2);for(let i=1;i<arr.length;i++){out+='H'+x(arr[i][0]).toFixed(2)+'V'+y(arr[i][1]).toFixed(2);}return out+'H'+x1;};
   const exact=pick('exact').checked;
-  const connected=arr=>arr.map(([a,b],i)=>(i?'L':'M')+x(a).toFixed(2)+' '+y(b).toFixed(2)).join('');
+  const connected=arr=>arr.map(([a,b],i)=>(i?'L':'M')+x(a).toFixed(2)+' '+y(b).toFixed(2)).join('')+'H'+x1;
   const path=(d,stroke,width,ex='')=>'<path d="'+d+'" fill="none" stroke="'+stroke+'" stroke-width="'+width+'" '+ex+'/>';
   const line=(xa,ya,xb,yb,co,sw,ex='')=>path('M'+xa+' '+ya+'L'+xb+' '+yb,co,sw,ex);
   const label=(xp,yp,txt,anchor='middle',cl='')=>'<text x="'+xp+'" y="'+yp+'" text-anchor="'+anchor+'" class="'+cl+'">'+txt+'</text>';
@@ -669,6 +670,8 @@ return function resultsPanel(host){
   const series=exact?step:connected;
   str+=path(series(U),'var(--muted,#556574)',2,'stroke-dasharray="7 5" stroke-linejoin="round"')+path(series(C),'var(--orange,#a95413)',short?2:2.5,'stroke-linejoin="round" stroke-linecap="round"');
   if(!exact)for(const [a,b] of U)str+='<rect x="'+(x(a)-2.5)+'" y="'+(y(b)-2.5)+'" width="5" height="5" stroke="var(--muted,#556574)" stroke-width="1.5" fill="white"/>';
+  const peak=C[C.length-1];
+  str+='<circle cx="'+x(peak[0])+'" cy="'+y(peak[1])+'" r="3.8" fill="white" stroke="var(--orange,#a95413)" stroke-width="2"><title>90.42% at 835.72 mean tokens</title></circle>';
   if(u)str+='<rect x="'+(x(u[0])-4)+'" y="'+(y(u[1])-4)+'" width="8" height="8" fill="white" stroke="var(--muted,#556574)" stroke-width="2"/>';
   if(c)str+='<circle cx="'+x(c[0])+'" cy="'+y(c[1])+'" r="4.4" fill="var(--orange,#a95413)" stroke="white" stroke-width="1.25"/>';
   svg.setAttribute('height',h);svg.setAttribute('viewBox','0 0 '+w+' '+h);svg.setAttribute('aria-label',(exact?'Exact step frontiers':'Connected measured points')+' for ConvPrice and uniform budgets. Actual selected costs and accuracies appear in the following table.');svg.innerHTML=str;
