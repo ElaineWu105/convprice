@@ -363,7 +363,28 @@ html.night #settings27.cp-compare {
 }
 @media(forced-colors:active){#settings27 .cmp-track{outline:1px solid CanvasText}#settings27 .cmp-track i{background:CanvasText;forced-color-adjust:none}#settings27 .cmp-cell[aria-pressed=true]{outline:3px solid Highlight}}
 
-.cp-widgets .results-layout{margin-top:52px}.cp-widgets .frontier .fr-head{font:600 clamp(25px,3vw,34px)/1.15 Newsreader,Georgia,serif}</style></head>
+.cp-widgets .results-layout{margin-top:52px}.cp-widgets .frontier .fr-head{font:600 clamp(25px,3vw,34px)/1.15 Newsreader,Georgia,serif}.cp-player .pricekey,.pricewhy,.pricefine{font-size:14px;color:var(--faint);line-height:1.55;text-wrap:pretty}.pricekey{padding:10px 24px 0}.pricewhy{margin:20px auto 6px}.pricefine{margin-bottom:16px}.pricekey b,.pricewhy b{color:var(--ink);font-weight:600}
+.cp-player #cp-explain{min-height:106px}
+.cp-widgets .lesson{line-height:1.62}.lesson p{color:var(--muted);text-wrap:pretty}.lesson .lessonrow{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.cp-widgets .lesson h3{font:600 clamp(25px,3vw,32px)/1.12 var(--head);letter-spacing:-.015em;color:var(--ink);margin:0}
+.lesson .switcher{background:var(--playbg);padding:4px;border-radius:24px;display:flex;border:1px solid var(--edge)}
+.lesson .switcher button{background:none;padding:6px 14px;font:500 14px/1.4 Inter,Arial,sans-serif;color:var(--faint);border:none;border-radius:22px}
+.lesson .switcher button[aria-pressed=true]{background:var(--pnl);box-shadow:0 1px 5px #15264524;color:var(--em)}
+.ribbon,.gainfigure{margin:20px 0 14px;padding:20px 28px;background:var(--playbg);border-radius:18px;font-variant-numeric:tabular-nums}
+.rrow{display:grid;grid-template-columns:12% repeat(6,1fr);align-items:center;text-align:center;font-size:14px;color:var(--faint)}
+.rrow strong{text-align:left;font-weight:500}.rrow span{position:relative;display:grid;place-items:center}.rrow i{font-style:normal;z-index:1}
+.rrow .yes{--tone:var(--em)}.rrow .no{--tone:var(--hot)}.r1 span{padding:14px 0}.r1 span:not(:last-child):before{content:'';position:absolute;height:2px;background:var(--rail);left:50%;width:100%}.r1 i{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--pnl);color:var(--tone);border:2px solid var(--tone);font-size:20px;font-weight:600}.r1 .anchor i{background:var(--em);color:var(--paper)}.r2 i{font-weight:600;color:var(--tone);background:color-mix(in srgb,var(--tone) 9%,transparent);border-radius:6px;min-width:34px;padding:2px 0}
+.readcaption{margin-bottom:10px}.scorepart{border-top:1px solid var(--edge);margin-top:36px;padding-top:34px}.scorepart h3+p{margin-top:12px}
+.gainhead{display:flex;justify-content:space-between;flex-wrap:wrap;font-size:14px;color:var(--faint)}.gainhead b{color:var(--ink);font-weight:600}
+.gainplot{margin:49px 18px 26px 64px;position:relative;background:linear-gradient(to right,var(--edge) 1px,transparent 1px) 0 0/25% 100%;border-right:1px solid var(--edge)}
+.gainline{height:52px;position:relative;display:flex;align-items:center;color:var(--lane);font-size:15px}
+.gainline b{position:absolute;right:calc(100% + 16px);font-weight:600}.gainline i{width:var(--rate);background:var(--lane);height:5px;border-radius:3px;position:relative}
+.gainline i:after{content:'';width:13px;height:13px;border-radius:50%;background:var(--lane);position:absolute;right:-6px;top:-4px}.gainline span{font-weight:600;margin-left:14px;white-space:nowrap}
+.gainline.qjohn span{position:absolute;right:calc(100% - var(--rate) + 14px);bottom:54%;margin:0}.minimum{position:absolute;left:26.875%;height:100%;z-index:1;border-left:2px dashed var(--faint)}
+.minimum span{position:absolute;top:-28px;transform:translateX(-50%);font-size:14px;white-space:nowrap}.gaxis{position:absolute;inset:100% 0 auto;display:flex;justify-content:space-between;font-size:13px;color:var(--faint);margin:4px -6px 0}
+.lesson details.mathmore{margin:16px 0 0;padding:0;background:none;border:none;font-size:15px}.lesson .mathmore summary{color:var(--em);cursor:pointer;font-weight:500}.mathmore p,.mathmore .eqn,#derivation,#rates{margin:14px 0}.mathmore .eqn{text-align:center;font-size:20px}.mathmore #derivation{font-variant-numeric:tabular-nums;line-height:1.9}.mathmore #derivation b:first-child{display:inline-block;min-width:54px}.mathmore table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}.mathmore th,.mathmore td{padding:6px 2px;text-align:right;border-bottom:1px solid var(--edge)}.mathmore th:first-child{text-align:left}.mathmore td:nth-child(2){color:var(--em);font-weight:600}
+@media(max-width:720px){.cp-player .pricekey{padding:10px 14px 0;font-size:13px}.cp-player #cp-explain{min-height:150px}.cp-widgets .lesson{font-size:15px}.ribbon,.gainfigure{padding:15px 10px}.rrow{grid-template-columns:18% repeat(6,1fr);font-size:11px}.r1 i{width:clamp(26px,8.1vw,42px);height:clamp(26px,8.1vw,42px);font-size:14px}.r2 i{min-width:22px}.gainplot{margin:45px 8px 24px 42px}.gainline{font-size:12px}.gainline b{right:calc(100% + 6px)}.gainline.qjack span{position:absolute;left:0;margin-left:0;bottom:62%;font-size:11px;background:var(--playbg);z-index:2;padding-right:2px}.gainline.qjohn span{font-size:11px;right:7%;bottom:58%}.minimum span,.gaxis{font-size:11px}.mathmore #derivation,.mathmore table{font-size:12px}.mathmore #derivation b:first-child{min-width:32px}.mathmore .eqn{font-size:16px}.gainhead span{display:none}.gainhead{font-size:13px}}
+</style></head>
 <body>
 <header id="mast"><a class="brand" href="#top"><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDIzLjAuMSwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjE5MSAxMTAgMjMyIDg0IiBlbmFibGUtYmFja2dyb3VuZD0ibmV3IDAgMCA2MTIgMzAxLjEiIHhtbDpzcGFjZT0icHJlc2VydmUiPgo8dGl0bGU+QXJ0Ym9hcmQgMjwvdGl0bGU+CjxwYXRoIGZpbGw9IiMwMTIxNjkiIGQ9Ik0yMDkuMiwxODguMWMtMS42LDAtMy40LDAuMS01LjMsMC4yYy0xLjksMC4xLTMuNSwwLjItNC44LDAuMmMtMC40LDAtMC44LDAtMS4yLTAuMWMtMC41LDAtMC44LTAuNC0wLjgtMC45CgljMCwwLDAsMCwwLTAuMWMwLTAuNSwwLjMtMSwwLjgtMS4zYzEtMC42LDIuMi0xLDMuNC0xLjFjMC42LTAuMSwxLjItMC4yLDEuOC0wLjRjMC42LTAuMiwxLjItMC41LDEuNi0xYzAuNS0wLjYsMC45LTEuMywxLjItMi4xCgljMC4zLTEuMiwwLjUtMi41LDAuNC0zLjhWMTI1YzAtMC41LTAuMy0xLTAuOC0xLjJjLTAuNi0wLjMtMS4zLTAuNS0yLTAuNmMtMC44LTAuMS0xLjYtMC4yLTIuNS0wLjJjLTAuOSwwLTEuNy0wLjEtMi40LTAuMgoJYy0xLjMtMC4xLTIuMS0wLjMtMi42LTAuNGMtMC41LTAuMS0wLjgtMC42LTAuNy0xLjFjMC0wLjQsMC4yLTAuOCwwLjUtMS4xYzAuMy0wLjMsMC43LTAuNSwxLjItMC42YzAuNS0wLjEsMC45LTAuMiwxLjQtMC4yCgljMC41LDAsMC45LTAuMSwxLjMtMC4xaDEwLjJjMi44LDAsNS42LTAuMSw4LjQtMC4zYzIuOC0wLjIsNi0wLjMsOS42LTAuM2M1LjYsMCwxMS4yLDAuNywxNi42LDIuMmM0LjksMS40LDkuNSwzLjcsMTMuNSw2LjkKCWMzLjksMy4zLDcuMSw3LjQsOS4xLDEyYzIuNCw1LjUsMy41LDExLjQsMy40LDE3LjRjMCw0LjEtMC45LDguMi0yLjgsMTEuOWMtMS44LDMuNy00LjMsNy03LjUsOS43Yy0zLjMsMi44LTcsNS4xLTExLDYuNgoJYy00LjMsMS42LTguOSwyLjQtMTMuNSwyLjRIMjA5LjIgTTIxNS45LDE3NC4xYzAsMS44LDAuNCwzLjUsMS4yLDVjMC44LDEuNCwxLjksMi42LDMuMywzLjVjMS40LDEsMywxLjcsNC42LDIuMQoJYzEuNywwLjQsMy41LDAuNyw1LjMsMC43YzEuOCwwLDMuNi0wLjMsNS4zLTAuN2MyLjItMC41LDQuMy0xLjIsNi4zLTIuMWMyLjMtMSw0LjUtMi4zLDYuNS0zLjhjMi4yLTEuNiw0LjItMy41LDUuOC01LjcKCWMxLjgtMi4zLDMuMi00LjksNC4yLTcuN2MxLjEtMy4zLDEuNi02LjcsMS42LTEwLjFjMC0zLjUtMC41LTcuMS0xLjYtMTAuNGMtMS45LTUuOS01LjYtMTEtMTAuNS0xNC44Yy0yLjMtMS43LTQuOC0zLjMtNy40LTQuNQoJYy00LjgtMi4yLTkuOS0zLjQtMTUuMi0zLjVjLTEuOCwwLTMuNiwwLjEtNS40LDAuM2MtMSwwLjEtMS45LDAuNC0yLjgsMC44Yy0wLjUsMC4yLTAuOSwwLjctMS4xLDEuMmMtMC4xLDAuNC0wLjIsMC44LTAuMiwxLjIKCUwyMTUuOSwxNzQuMXoiLz4KPHBhdGggZmlsbD0iIzAxMjE2OSIgZD0iTTI5My4zLDE5MC4xYy0yLjIsMC4xLTQuNS0wLjMtNi42LTEuMWMtMS43LTAuNy0zLjEtMS44LTQuMS0zLjJjLTEtMS41LTEuOC0zLjItMi4xLTUKCWMtMC40LTIuMS0wLjYtNC4zLTAuNi02LjVjMC0xLjcsMC0zLjYsMC4xLTUuN2MwLTIuMSwwLjEtNC4yLDAuMS02LjNjMC0yLjIsMC00LjMsMC4xLTYuM2MwLTIuMSwwLjEtMy45LDAuMS01LjUKCWMwLjEtMC43LTAuNC0xLjQtMS4xLTEuNmMtMC43LTAuMi0xLjUtMC40LTIuMS0wLjZjLTAuOS0wLjItMS44LTAuNS0yLjctMC44Yy0wLjQtMC4xLTAuNy0wLjQtMC43LTAuOGMwLTAuNCwwLjMtMC44LDAuNy0wLjkKCWMwLDAsMCwwLDAuMSwwYzAuNy0wLjEsMS4zLTAuMSwyLTAuMWMwLjgsMCwxLjYsMCwyLjQsMC4xYzAuOCwwLjEsMS42LDAuMSwyLjQsMC4xYzAuOCwwLDEuNywwLDIuNS0wLjFjMC44LTAuMSwxLjctMC4xLDIuNS0wLjEKCWMwLjgsMCwxLjIsMC4xLDEuNCwwLjRjMC4yLDAuNSwwLjMsMS4xLDAuMywxLjdjMCw1LDAsMTAtMC4xLDE1Yy0wLjEsNS0wLjEsOS45LTAuMSwxNWMtMC4xLDIsMC44LDQsMi4zLDUuM2MxLjksMS4zLDQuMiwyLDYuNSwxLjgKCWMyLjUsMC4xLDQuOS0wLjIsNy4zLTAuOWMxLjUtMC40LDIuOC0xLjIsNC0yLjNjMC45LTAuOSwxLjUtMiwxLjctMy4yYzAuMy0xLjEsMC40LTIuMywwLjQtMy41YzAtNCwwLTgsMC4xLTEyCgljMC4xLTQsMC4xLTcuOSwwLjEtMTJjMC0wLjMtMC4xLTAuNS0wLjItMC44Yy0wLjItMC4zLTAuNS0wLjUtMC44LTAuNmMtMC40LTAuMS0xLTAuMy0xLjctMC41Yy0wLjctMC4yLTEuOC0wLjUtMy4xLTAuOAoJYy0wLjQtMC4xLTEuMS0wLjQtMi0wLjdzLTEuMy0wLjctMS4zLTEuMWMwLTAuNCwwLjMtMC42LDAuOC0wLjdjMC42LTAuMSwxLjEtMC4yLDEuNy0wLjJjMSwwLDEuOSwwLDIuOSwwLjEKCWMwLjksMC4xLDEuOSwwLjEsMi45LDAuMWMxLjEsMCwyLjIsMCwzLjMtMC4xYzEuMS0wLjEsMi4yLTAuMSwzLjMtMC4xYzAuNSwwLDEsMC4yLDEuNSwwLjRjMC42LDAuMywwLjksMC45LDAuOSwyCgljMCw1LjctMC4xLDExLjMtMC4yLDE3Yy0wLjEsNS42LTAuMiwxMS4zLTAuMiwxN2MwLDEuMiwwLjQsMS45LDEuMSwyLjJjMC42LDAuMywxLjIsMC40LDEuOCwwLjRjMi4yLDAsMy43LDAsNC41LDAuMQoJYzAuOSwwLjEsMS4zLDAuNCwxLjMsMWMwLDAuNC0wLjIsMC43LTAuNSwwLjljLTAuNiwwLjItMS4xLDAuNC0xLjcsMC40Yy00LDAuNi03LjEsMS4xLTkuMywxLjVjLTEuNCwwLjMtMi44LDAuNS00LjIsMC43CgljLTAuNCwwLTAuNy0wLjItMC44LTAuNWMtMC4xLTAuNC0wLjEtMC45LTAuMS0xLjN2LTIuNmMwLTAuOS0wLjMtMS4zLTAuOC0xLjNjLTAuNywwLjEtMS40LDAuNS0xLjksMWMtMC44LDAuNy0xLjksMS40LTMuMiwyLjMKCWMtMS40LDAuOS0zLDEuNy00LjYsMi4zQzI5Ny4zLDE4OS44LDI5NS4zLDE5MC4yLDI5My4zLDE5MC4xIi8+CjxwYXRoIGZpbGw9IiMwMTIxNjkiIGQ9Ik0zMzUuNywxMjQuM2MwLjEtMS4xLTAuMi0yLjMtMC44LTMuMmMtMC41LTAuNi0xLjItMS4xLTEuOS0xLjNjLTAuNy0wLjMtMS4zLTAuNS0xLjktMC42CgljLTAuNS0wLjEtMC45LTAuNS0wLjgtMWMwLTAuNCwwLjItMC43LDAuNi0wLjhjMC42LTAuMywxLjItMC41LDEuOC0wLjdsNy42LTIuOWMwLjMtMC4xLDAuNi0wLjIsMC45LTAuMmgxYzAuMywwLDAuNiwwLjIsMC44LDAuNAoJYzAuMywwLjUsMC41LDEuMSwwLjQsMS42djQ2LjFjMCwxLjIsMC4zLDEuOCwxLDEuOGMwLjYtMC4yLDEuMi0wLjQsMS43LTAuN2MxLTAuNSwyLjItMS4xLDMuNS0xLjljMS4zLTAuOCwyLjgtMS43LDQuMy0yLjYKCWMxLjUtMSwyLjktMS45LDQuMi0yLjhjMS4zLTAuOSwyLjMtMS43LDMuMi0yLjRjMC45LTAuNywxLjMtMS4zLDEuMy0xLjZjMC0wLjYtMC4yLTEuMy0wLjctMS43Yy0wLjQtMC40LTAuOS0wLjctMS41LTEKCWMtMC41LTAuMy0xLTAuNS0xLjUtMC44Yy0wLjQtMC4yLTAuNy0wLjYtMC43LTEuMWMwLTAuMywwLjItMC42LDAuNS0wLjhjMC4zLTAuMiwwLjctMC4zLDEuMS0wLjNjMS4yLDAsMi42LDAsNC4xLDAuMQoJYzEuNSwwLjEsMywwLjEsNC41LDAuMWMxLjQsMCwyLjksMCw0LjQtMC4xYzEuNS0wLjEsMi45LTAuMSw0LTAuMWMwLjUsMCwxLDAuMSwxLjUsMC4yYzAuNSwwLjIsMC43LDAuNiwwLjcsMS4xCgljMCwwLjMtMC4yLDAuNi0wLjYsMC44Yy0wLjUsMC4zLTEsMC41LTEuNSwwLjdjLTAuNiwwLjItMS4yLDAuNC0xLjksMC42Yy0wLjYsMC4yLTEuMSwwLjQtMS41LDAuNWMtMC44LDAuNC0yLjQsMS4yLTQuOCwyLjUKCWMtMi40LDEuMy00LjgsMi43LTcuMyw0LjJjLTIuNSwxLjUtNC43LDIuOS02LjcsNC4yYy0xLjksMS4zLTIuOSwyLjEtMi45LDIuNGMwLDAuMywwLjEsMC43LDAuMywxYzAuMiwwLjIsMC40LDAuNCwwLjYsMC42CglsMTkuNCwxNy42YzEsMC45LDIuMSwxLjcsMy4zLDIuNGMxLjEsMC41LDIsMSwyLjksMS4zYzAuOCwwLjMsMS41LDAuNiwyLDAuOGMwLjUsMC4yLDAuNywwLjUsMC43LDAuOWMwLDAuNy0xLDEuMS0yLjksMS4xCgljLTEuMiwwLTIuNS0wLjEtMy45LTAuMmMtMS40LTAuMS0zLTAuMi00LjctMC4yYy0xLjQsMC0yLjgsMC4xLTQuMywwLjJjLTEuMywwLjEtMi43LDAuMi00LDAuMmMtMC45LDAtMS43LDAtMi42LTAuMgoJYy0wLjUtMC4xLTAuOC0wLjUtMC44LTAuOWMwLTAuNSwwLjQtMSwwLjktMS4xYzAuOC0wLjIsMS42LTAuNCwyLjQtMC41YzAuNS0wLjEsMS4xLTAuMiwxLjUtMC42YzAuNC0wLjIsMC42LTAuNiwwLjYtMQoJYzAtMC40LTAuNC0xLTEuMi0xLjhsLTE2LjktMTZjLTAuNS0wLjQtMC44LTAuNy0xLTAuN2MtMC41LDAtMC44LDAuMi0wLjgsMC42djE1LjljLTAuMSwxLDAuMiwxLjksMC44LDIuNmMwLjUsMC40LDEsMC44LDEuNiwwLjkKCWMwLjcsMC4zLDEuNSwwLjUsMi4zLDAuNmMwLjYsMC4xLDEsMC40LDEsMWMwLDAuNC0wLjMsMC43LTAuOCwwLjljLTAuNiwwLjEtMS4yLDAuMi0xLjcsMC4yYy0xLjMsMC0yLjYtMC4xLTMuOC0wLjIKCWMtMS4yLTAuMS0yLjUtMC4yLTMuNy0wLjJjLTEuNCwwLTIuOCwwLjEtNC4zLDAuMmMtMS41LDAuMS0yLjgsMC4yLTMuOCwwLjJjLTAuNSwwLTEuMS0wLjEtMS42LTAuMmMtMC43LTAuMS0xLjEtMC40LTEuMS0xCgljMC0wLjQsMC4yLTAuOSwwLjYtMS4xYzAuNS0wLjIsMS0wLjQsMS41LTAuNWMwLjctMC4yLDEuNS0wLjQsMi4xLTAuNmMwLjYtMC4xLDEuMi0wLjQsMS44LTAuN2MwLjUtMC4zLDAuOS0wLjgsMS4yLTEuMwoJYzAuMy0wLjksMC40LTEuOCwwLjQtMi43TDMzNS43LDEyNC4zIi8+CjxwYXRoIGZpbGw9IiMwMTIxNjkiIGQ9Ik0zODguNSwxNjIuMWMtMC4yLDAuNS0wLjIsMS0wLjIsMS42djIuNGMwLDIuMywwLjIsNC43LDAuNiw3YzAuNCwyLjEsMS4yLDQuMiwyLjQsNmMxLjMsMS44LDMsMy4zLDQuOSw0LjIKCWMyLjYsMS4yLDUuNSwxLjcsOC4zLDEuNmMxLjcsMC4xLDMuNC0wLjIsNS0wLjdjMS0wLjMsMi0wLjksMi44LTEuNWMwLjYtMC41LDEuMS0xLDEuNi0xLjZjMC4zLTAuNCwwLjctMC43LDEuMi0wLjcKCWMwLjcsMCwxLDAuMywxLDAuOWMtMC4yLDAuNi0wLjUsMS4yLTAuOSwxLjdjLTAuOCwxLjItMS44LDIuMi0yLjksM2MtMS42LDEuMi0zLjMsMi4yLTUuMSwyLjljLTIuNCwwLjktNC45LDEuNC03LjQsMS4zCgljLTYuMiwwLTExLTItMTQuNC02LjFjLTMuNC00LjEtNS4xLTkuNi01LjEtMTYuN2MwLTIuOCwwLjQtNS41LDEuMi04LjFjMC44LTIuNywyLjEtNS4zLDMuNy03LjZjMS43LTIuMywzLjktNC4yLDYuMy01LjcKCWMyLjgtMS42LDUuOS0yLjMsOS4xLTIuMmMyLjgtMC4xLDUuNiwwLjUsOC4xLDEuOGMyLDEuMSwzLjksMi41LDUuMyw0LjNjMS4zLDEuNSwyLjMsMy4zLDIuOSw1LjJjMC41LDEuNCwwLjgsMi45LDAuOSw0LjUKCWMwLjEsMC43LTAuMSwxLjQtMC40LDIuMWMtMC4zLDAuMy0wLjksMC41LTEuOCwwLjVMMzg4LjUsMTYyLjEgTTM5OS4yLDE1OC43YzIsMCw0LTAuMSw1LjktMC4zYzEuMi0wLjEsMi40LTAuNCwzLjUtMQoJYzAuNy0wLjMsMS4zLTAuOSwxLjYtMS43YzAuMy0wLjgsMC40LTEuNywwLjQtMi42YzAtMS45LTAuOS0zLjctMi40LTQuOWMtMS43LTEuMy0zLjgtMi01LjktMmMtMS45LDAtMy44LDAuNC01LjQsMS4zCgljLTEuNSwwLjgtMi45LDEuOC00LDMuMWMtMSwxLjEtMS45LDIuMy0yLjUsMy43Yy0wLjUsMS0wLjgsMi4xLTAuOSwzLjJjMCwwLjIsMCwwLjQsMC4yLDAuNWMwLjMsMC4yLDAuNywwLjMsMS4xLDAuMwoJYzAuNiwwLjEsMS42LDAuMSwyLjksMC4yQzM5NC45LDE1OC43LDM5Ni44LDE1OC43LDM5OS4yLDE1OC43TDM5OS4yLDE1OC43eiIvPgo8L3N2Zz4K" alt="Duke"><span>ConvPrice</span></a>
 <nav aria-label="Main"><a href="#convprice">ConvPrice</a><a href="#method">Method</a><a href="#results">Results</a><button id="theme" aria-label="Switch to dark mode"><svg viewBox="0 0 24 24"><path class="moon" d="M20 14A9 9 0 0 1 10 3a9 9 0 1 0 10 11Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></g></svg></button></nav></header>
@@ -394,6 +415,7 @@ html.night #settings27.cp-compare {
 </div>
 <div class="cp-stage">
 <div class="cp-top"><b id="cp-mode">Recorded run</b><div class="cp-price"><label for="price">Shared price</label><input type="range" min="0" max="15" value="4.3" step="0.01" id="price"><output id="priceval" for="price">4.30</output><button id="cp-reset" title="Reset to the measured price of 4.30" aria-label="Reset price to 4.30">Reset</button></div></div>
+<div class="pricekey">How much more likely is the answer to match the model’s own answer at 1,024 tokens? The shared price sets the minimum gain required to continue, in <b>percentage points per 100 extra thinking tokens</b>.</div>
 <div class="cp-runway">
 <div class="cp-axis"><span>Thinking tokens</span><div><i>0</i><i>128</i><i>256</i><i>512</i><i>640</i></div></div>
 <div id="cp-lanes"></div>
@@ -401,11 +423,38 @@ html.night #settings27.cp-compare {
 <div id="cp-explain" role="status" aria-live="polite"></div>
 <div class="cp-controls"><button id="cp-play" type="button">Play</button><button id="cp-back" type="button" aria-label="Previous checkpoint">&#10094;</button><div id="cp-stops" role="group" aria-label="Jump to a checkpoint"></div><button id="cp-next" type="button" aria-label="Next checkpoint">&#10095;</button></div>
 </div>
-<div class="cp-note">A higher price makes it harder to earn more tokens. Try 12 or 14, then press Replay. The model answers are recorded. Changing the price simulates new stopping decisions.</div>
-<details class="cp-solutions"><summary>How do the answers and the price work?</summary><div><p><b>Jack</b> gets $100 ÷ 5 = $20. His new balance is $100 + $20 = <strong>$120</strong>.</p><p><b>John</b> loses two inches along each dimension to the walls. One box holds (5 − 2) × (6 − 2) × (4 − 2) = 24 in³. Three boxes hold <strong>72 in³</strong>.</p><p style="grid-column:1/-1">At every checkpoint, ConvPrice compares predicted agreement gain with the price. Both are in percentage points per 100 extra thinking tokens. At the reported price of 4.30, Jack’s gain at 256 is 0.71 and John’s is 15.38. Only John continues. The price applies to each request independently.</p></div></details>
+<div class="pricewhy"><b>Why 4.30?</b> Giving every prompt a 640-token thinking limit cost 756.38 tokens on average, including the prompt and answer readouts. We replayed 720 GSM8K prompts at 242 prices. Of the 119 that fit this budget, <b>4.30</b> gave the highest accuracy (89.44%) at 755.45 tokens per prompt.</div>
+<div class="pricefine">The same price applies to every prompt in this run. Drag the slider to try another price on these two questions.</div>
+<details class="cp-solutions"><summary>How do you solve the two problems?</summary><div><p><b>Jack</b> gets $100 ÷ 5 = $20. His new balance is $100 + $20 = <strong>$120</strong>.</p><p><b>John</b> loses two inches along each dimension to the walls. One box holds (5 − 2) × (6 − 2) × (4 − 2) = 24 in³. Three boxes hold <strong>72 in³</strong>.</p></div></details>
 </div></section>
-<section class="section" id="method" aria-labelledby="cp-method-title"><div class="wrap"><div class="heading"><div class="k">Method</div><h2 id="cp-method-title">Learning When to Stop</h2><p>A finished trace provides a target for every checkpoint. A shared price turns those predictions into a budget decision.</p></div><div class="methodgrid"><figure class="trace"><div class="method-k"><span>Offline training · readout trace</span></div><h3>Follow the provisional answers</h3><div class="trace-controls"><button data-example="0" aria-pressed="true"><span>Duncan’s age</span></button><button data-example="1" aria-pressed="false"><span>A settled error</span></button></div><div class="tracelist" id="tracelist"></div><figcaption class="caption" aria-live="polite" id="tracedesc"></figcaption></figure><div><ol class="walk"><li><span class="n">1</span><b>Label agreement</b><p>Compare each answer with the model’s own final readout at 1,024 tokens.</p></li><li><span class="n">2</span><b>Predict the return on extra thinking</b><p>Fit logistic predictors on 480 unlabeled pilot problems per task. Use answer confidence, changes and the reasoning trace so far.</p></li><li><span class="n">3</span><b>Advance one checkpoint</b><p>Compare the best predicted agreement gain per token with the shared price. Recompute after each block.</p></li></ol><details><summary><span>View the stopping rule</span></summary><div class="equation"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>I</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><munder><mo>max</mo><mrow><mi>u</mi><mo>&gt;</mo><mi>t</mi></mrow></munder><mfrac><mrow><msub><mover><mi>m</mi><mo>^</mo></mover><mrow><mi>t</mi><mo>→</mo><mi>u</mi></mrow></msub><mo>−</mo><msub><mover><mi>m</mi><mo>^</mo></mover><mrow><mi>t</mi><mo>→</mo><mi>t</mi></mrow></msub></mrow><mrow><mi>u</mi><mo>−</mo><mi>t</mi></mrow></mfrac><mo>≥</mo><mi>λ</mi></mrow></math><span class="caption">Continue if the inequality holds.</span></div></details></div></div></div></section>
-
+<section class="section" id="method" aria-labelledby="cp-method-title">
+<div class="heading"><h2 id="cp-method-title">Learning When to Stop</h2>
+<p>How can a model learn from an unfinished answer when nobody has told it the right one?</p></div>
+<div class="cp-player lesson">
+<div class="lessonrow"><h3>Learn from the model’s own answers</h3><div class="switcher"><button data-sample="0" aria-pressed="true">Age problem</button><button data-sample="1" aria-pressed="false">Settled error</button></div></div>
+<p id="ageintro"></p>
+<div class="ribbon" id="agechart"></div>
+<div class="readcaption" id="agecaption" aria-live="polite"></div>
+<p>On 480 unlabeled problems per task, we use these matches as training labels. Logistic models learn to predict agreement at each candidate checkpoint from the current answer’s confidence, previous answer changes and the reasoning so far.</p>
+<div class="scorepart"><h3>What would another 256 tokens buy?</h3>
+<p>At 256 tokens, Jack and John both get 120. For each question, ConvPrice predicts how likely each answer is to match the final one. It checks every later checkpoint and takes the largest gain per 100 extra tokens.</p>
+<div class="gainfigure">
+<div class="gainhead"><b>Predicted agreement gain per 100 extra thinking tokens</b><span>Percentage points</span></div>
+<div class="gainplot">
+<div class="minimum"><span>Shared price <b>4.30</b></span></div>
+<div class="gainline qjack"><b>Jack</b><i></i><span></span></div>
+<div class="gainline qjohn"><b>John</b><i></i><span></span></div>
+<div class="gaxis"><span>0</span><span>4</span><span>8</span><span>12</span><span>16</span></div>
+</div></div>
+<p>At the reported price, Jack stops. John gets another 256 tokens and changes his answer to 24. ConvPrice checks again at 512, then continues to 640, where John gets 72.</p>
+<details class="mathmore"><summary>How do we get 0.71 and 15.38?</summary>
+<p>Both questions have their steepest predicted gain from 256 to 512 tokens. Subtract the two predicted probabilities in percentage points, then divide by 2.56 to express the change per 100 tokens.</p>
+<div id="derivation"></div>
+<p>Each column below uses the same information available at 256. The best rate determines whether the model advances <b>one checkpoint</b> and scores the question again.</p>
+<div id="rates"></div>
+<div class="eqn"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>I</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><munder><mo>max</mo><mrow><mi>u</mi><mo>&gt;</mo><mi>t</mi></mrow></munder><mfrac><mrow><msub><mover><mi>m</mi><mo>^</mo></mover><mrow><mi>t</mi><mo>→</mo><mi>u</mi></mrow></msub><mo>−</mo><msub><mover><mi>m</mi><mo>^</mo></mover><mrow><mi>t</mi><mo>→</mo><mi>t</mi></mrow></msub></mrow><mrow><mi>u</mi><mo>−</mo><mi>t</mi></mrow></mfrac><mo>≥</mo><mi>λ</mi></mrow></math></div>
+<p>At checkpoint <i>t</i>, the model estimates the probability of agreement at <i>u</i> using only what it has seen by <i>t</i>. The formula uses probability per token. Multiplying by 10,000 gives percentage points per 100 tokens. The selected price λ ≈ 0.00043038846 therefore displays as 4.30.</p>
+</details></div></div></section>
 <section class="section" id="results" aria-labelledby="cp-results-title"><div class="wrap"><div class="heading"><div class="k">Interactive results</div><h2 id="cp-results-title">Evaluation Results</h2><p>We tested three models on 640 held-out math problems. Each appeared in three versions. At the same average token cost, how many more prompts did ConvPrice answer correctly?</p></div><section id="settings27" class="cp-compare" aria-labelledby="cmp-title">
   <div class="cmp-lead">
     <h3 id="cmp-title">ConvPrice answered more prompts correctly in 24 of 27 comparisons</h3>
@@ -533,19 +582,86 @@ return function resultsPanel(host){
 };
 })();
 
-const $=s=>board.querySelector(s),S={sample:0};
-function trace(){const cap=[128,256,512,640,768,1024],val=S.sample?[20,20,20,20,20,20]:[32,32,38,38,38,38];$('#tracelist').innerHTML=val.map((v,i)=>'<div class="tnode '+(v===val[5]?'':'no')+'"><small>'+cap[i]+'</small><strong>'+v+'</strong><span>'+'label '+(+(v===val[5]))+'</span></div>').join('');$('#tracedesc').textContent=S.sample?'Held-out GSM8K #0894, Qwen3.5-4B. All readouts agree with 20, although the correct answer is 26.':'Qwen3-8B pilot. The first two answers differ from the final 38. Only the last four receive label 1.';board.querySelectorAll('[data-example]').forEach(b=>b.setAttribute('aria-pressed',+(b.dataset.example)===S.sample))}
-
-trace();renderFrontier($('#front'));
-board.addEventListener('click',ev=>{const b=ev.target.closest('[data-example]');if(b){S.sample=+b.dataset.example;trace()}});
+renderFrontier(board.querySelector('#front'));
 }
 boot();})();
+(()=>{
+const predictions=Object.values({
+  "gsm8k-test-1167": {
+    "variant": "clean",
+    "at": 256,
+    "caps": [
+      256,
+      512,
+      640,
+      768,
+      1024
+    ],
+    "m": [
+      0.9769299050829046,
+      0.9951814604214265,
+      0.9971802702733977,
+      0.9974885237263518,
+      0.9976856057910134
+    ],
+    "rates_pp_per_100": [
+      0.7129513804110141,
+      0.5273532601690929,
+      0.40153552037982837,
+      0.27025651963683384
+    ],
+    "index_pp_per_100": 0.7129513804110141
+  },
+  "gsm8k-test-0106": {
+    "variant": "clean",
+    "at": 256,
+    "caps": [
+      256,
+      512,
+      640,
+      768,
+      1024
+    ],
+    "m": [
+      0.28075577586863915,
+      0.6743822873916071,
+      0.8398856529857871,
+      0.9210592236594435,
+      0.9858910773925553
+    ],
+    "rates_pp_per_100": [
+      15.376035606365935,
+      14.560673883259064,
+      12.505926714664145,
+      9.181449238592657
+    ],
+    "index_pp_per_100": 15.376035606365935
+  }
+}), $=s=>document.querySelector(s);
+function sample(k){
+ const caps=['128','256','512','640','768','1,024'],ans=k?[20,20,20,20,20,20]:[32,32,38,38,38,38];
+ $('#ageintro').textContent=k?'On a held-out GSM8K problem, Qwen3.5-4B gives the same wrong answer at every checkpoint.':'Asked how old Adam will be in eight years, Qwen3-8B first says 32. At 512 tokens it changes its answer to 38.';
+ $('#agechart').innerHTML=['Tokens','Answer','Match'].map((label,r)=>'<div class="rrow r'+r+'"><strong>'+label+'</strong>'+ans.map((a,i)=>'<span class="'+(a===ans[5]?'yes':'no')+(i===5?' anchor':'')+'"><i>'+(r===0?caps[i]:r===1?a:a===ans[5]?'1':'0')+'</i></span>').join('')+'</div>').join('');
+ $('#agecaption').innerHTML=k?'<b>All six answers match, but the correct answer is 26.</b> Agreement can miss a persistent error. This held-out example illustrates the limitation.':'<b>The final answer, 38, supplies the labels.</b> Each answer that matches it gets a 1. The two earlier answers get a 0.';
+ document.querySelectorAll('[data-sample]').forEach((b,i)=>b.setAttribute('aria-pressed',String(k===i)));
+}
+document.querySelectorAll('[data-sample]').forEach(b=>b.onclick=()=>sample(+b.dataset.sample));sample(0);
+const names=['Jack','John'];
+predictions.forEach((d,i)=>{
+ const row=$('.gainline.'+(i?'qjohn':'qjack')),v=d.index_pp_per_100;
+ row.style.setProperty('--rate',v/16*100+'%');
+ row.querySelector('span').textContent=v.toFixed(2)+' · '+(v>=4.303884633958459?'Continue':'Stop');
+});
+$('#derivation').innerHTML=predictions.map(({m,index_pp_per_100:v},i)=>'<div><b>'+names[i]+'</b> ('+(100*m[1]).toFixed(3)+' − '+(100*m[0]).toFixed(3)+') ÷ 2.56 ≈ <b>'+v.toFixed(2)+'</b></div>').join('');
+$('#rates').innerHTML='<table><thead><tr><th>Later cap</th><th>512</th><th>640</th><th>768</th><th>1,024</th></tr></thead><tbody>'+predictions.map((d,i)=>'<tr><th>'+names[i]+'</th>'+d.rates_pp_per_100.map(g=>'<td>'+g.toFixed(2)+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+})();
+
 (()=>{
 const qs=s=>document.querySelector(s),p=qs('#price'),msg=qs('#cp-explain'),stage=qs('.cp-stage'),play=qs('#cp-play'),prev=qs('#cp-back'),next=qs('#cp-next'),caps=[0,128,256,512,640,768,1024],scores=[[10.654159801681672, 0.7129513804110141, 0.0320885361988093, -0.006092237844424498, -0.014962222065991772], [13.70833212563441, 15.376035606365935, 28.594453039798008, 0.9640866474020047, 0.1369489336531214]],rm=matchMedia('(prefers-reduced-motion: reduce)');
 const labels=['Start','128','256','512','640','768','1,024'],values=[['','$120','$120','$120','$120','$120','$120'],['','120','120','24','72','72','72']];
 let step=0,price=430,playing=false,seen=false,tokenFrame=0,timeout=0,flight=null,pausedByScroll=false;
 const real=()=>price===430,end=()=>Math.max(limit(0),limit(1)),scale=()=>caps[Math.max(4,end())];
-function limit(i){let q=scores[i].findIndex(g=>g*100<price);return q===-1?6:q+1}
+function limit(i){let q=scores[i].findIndex(g=>g<(real()?4.303884633958459:price/100));return q===-1?6:q+1}
 function fmt(g){return Math.abs(g-price/100)<.005?g.toFixed(4):g.toFixed(2)}
 qs('#cp-lanes').innerHTML=['Jack','John'].map((n,i)=>'<div class="cp-lane '+(i?'qjohn':'qjack')+'"><div class="cp-who"><strong>'+n+'</strong><small>0 tokens</small></div><div class="cp-track"><div class="cp-fill"></div>'+caps.slice(1).map(c=>'<span class="cp-dot" style="left:'+c/scale()*100+'%"><b></b><em></em></span>').join('')+'</div></div>').join('');
 const lanes=Array.from(document.querySelectorAll('.cp-lane')).map(el=>({el,bar:el.querySelector('.cp-fill'),count:el.querySelector('small'),dots:Array.from(el.querySelectorAll('.cp-dot'))}));
@@ -557,11 +673,19 @@ function status(){
  if(!step)note('Both questions start with the same allowance.','Play the run to watch the first 128 thinking tokens go to each question.');
  if(!step)return;
  const stops=[limit(0),limit(1)], continuing=stops.filter(t=>t>step).length, words=['Jack','John'];
- const explain=stops.map((t,i)=>{if(t<step)return words[i]+' stopped at '+caps[t]+'.';if(step===6)return words[i]+' reached the cap.';let g=scores[i][step-1];return words[i]+' '+(t===step?'stops':'continues')+' ('+fmt(g)+(t===step?' &lt; ':' ≥ ')+v+').'}).join(' ');
+ if(step===2&&real()){
+ note('Both still say 120. Only John gets 256 more tokens.','For every 100 extra tokens, predicted agreement rises by 0.71 percentage points for Jack and 15.38 for John. Only John clears the shared minimum of 4.30.');return
+ }
+ const explain=stops.map((t,i)=>{
+ const name=words[i],at=Math.min(step,t);
+ if(at===6)return name+' reached the 1,024-token limit.';
+ const gain=fmt(scores[i][at-1]);
+ if(t<step)return name+' stopped at '+caps[t]+' tokens with a predicted gain of '+gain+' points per 100 tokens.';
+ return name+'’s predicted gain of '+gain+' points per 100 tokens '+(t===step?'falls below':'meets or exceeds')+' the '+v+'-point minimum.';
+ }).join(' ');
  if(step===end()){
- let a=caps[stops[0]],b=caps[stops[1]],correct=stops[1]>=4;
- const reasons=stops.map((t,i)=>t===6?words[i]+' reached the 1,024-token cap':words[i]+' stopped at '+caps[t]+' ('+fmt(scores[i][t-1])+' &lt; '+v+')');
- note(reasons.join(' · '),correct?'Both answers are correct. Jack keeps $120 and John gets 72 in³ for three boxes.'+(b>640?' John’s answer stayed at 72 after 640 tokens.':''):'Jack is correct. John returned 120, the outside volume of one box. The three interiors hold 72 in³.');return
+ const correct=stops[1]>=4;
+ note(correct?'Both answers are correct. Jack keeps $120 and John gets 72 in³.':'John stops at 120 in³, the outside volume of one box. The three interiors hold 72 in³.',explain);return
  }
  const n=caps[step+1]-caps[step],which=continuing===2?'Both questions get '+n+' more tokens each.':(stops[1]>step?'Only John':'Only Jack')+' gets '+n+' more tokens.';
  const story=['','Both readouts are 120.','Both still say 120.','24 in³ fits one box.','72 in³ fits all three.','John still has 72.'];
@@ -592,7 +716,7 @@ function move(){
  note((both?'Both questions receive ':'John receives ')+delta+' more tokens'+(both?' each.':'.'),both?'The answers update when the counters reach '+dest+' thinking tokens.':'Jack keeps $120. Watch John’s token count rise to '+dest+'.');
  function frame(now){if(!playing||flight!==f)return;f.elapsed+=Math.max(0,now-lastTime);lastTime=now;let t=Math.min(1,f.elapsed/f.duration);
  lanes.forEach((l,i)=>{if(step<limit(i))count(i,caps[step]+delta*t)});
- if(t<1)tokenFrame=requestAnimationFrame(frame);else{step++;flight=null;paint();if(step===end())cancel();else timeout=setTimeout(move,step===2?4200:step===3?3200:2000)}}
+ if(t<1)tokenFrame=requestAnimationFrame(frame);else{step++;flight=null;paint();if(step===end())cancel();else timeout=setTimeout(move,step===2?6800:step===3?3200:2000)}}
  tokenFrame=requestAnimationFrame(frame)
 }
 function start(){clearTimeout(timeout);seen=true;if(step===end()){jump(0)}playing=true;buttons();move()}
